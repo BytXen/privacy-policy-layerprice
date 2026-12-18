@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy · Datenschutzerklärung · Layerprice</title>
+    <style>
+      /* The app's colours, type and radius (src/css/tokens.css), so these pages look like it. */
+      @font-face {
+        font-family: 'Inter';
+        font-weight: 400 700;
+        font-display: swap;
+        src: url('inter-latin.woff2') format('woff2');
+      }
+      @font-face {
+        font-family: 'Plus Jakarta Sans';
+        font-weight: 600 800;
+        font-display: swap;
+        src: url('plus-jakarta-sans-latin.woff2') format('woff2');
+      }
+      :root,
+      :root[data-theme='light'] {
+        color-scheme: light;
+        --bg: #eef0f3;
+        --surface: #ffffff;
+        --text: #0e1116;
+        --muted: #5a6170;
+        --rule: #e2e5ea;
+        --link: #c2410c;
+        --draft-bg: #fffbeb;
+        --draft-ink: #92400e;
+        --draft-edge: #fde68a;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme='light']) {
+          color-scheme: dark;
+          --bg: #0b0d10;
+          --surface: #15181d;
+          --text: #eef0f3;
+          --muted: #9aa3af;
+          --rule: #22262d;
+          --link: #fb923c;
+          --draft-bg: #2a2213;
+          --draft-ink: #f6c87a;
+          --draft-edge: #5c4813;
+        }
+      }
+      :root[data-theme='dark'] {
+        color-scheme: dark;
+        --bg: #0b0d10;
+        --surface: #15181d;
+        --text: #eef0f3;
+        --muted: #9aa3af;
+        --rule: #22262d;
+        --link: #fb923c;
+        --draft-bg: #2a2213;
+        --draft-ink: #f6c87a;
+        --draft-edge: #5c4813;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          0.9375rem/1.6 'Inter',
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+        overflow-wrap: break-word;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 16px 16px 48px;
+      }
+      .back {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        color: var(--text);
+        font-size: 1rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .draft {
+        margin: 8px 0 16px;
+        padding: 12px 16px;
+        border: 1px solid var(--draft-edge);
+        border-radius: 14px;
+        background: var(--draft-bg);
+        color: var(--draft-ink);
+        font-size: 0.8125rem;
+        line-height: 1.5;
+      }
+      .langs {
+        display: flex;
+        gap: 8px;
+        margin: 0;
+        font-size: 0;
+      }
+      .langs a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        padding: 0 16px;
+        border-radius: 12px;
+        background: var(--surface);
+        color: var(--text);
+        font-size: 0.875rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      article {
+        margin-top: 16px;
+        padding: 20px;
+        border-radius: 20px;
+        background: var(--surface);
+        scroll-margin-top: 8px;
+      }
+      h1,
+      h2 {
+        font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+        line-height: 1.25;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 1.75rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        margin: 20px 0 8px;
+        padding-top: 20px;
+        border-top: 1px solid var(--rule);
+        font-size: 1.0625rem;
+        font-weight: 700;
+      }
+      p,
+      ul {
+        margin: 0 0 12px;
+        color: var(--muted);
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin: 0 0 8px;
+      }
+      article > :last-child {
+        margin-bottom: 0;
+      }
+      strong {
+        color: var(--text);
+      }
+      a {
+        color: var(--link);
+        overflow-wrap: anywhere;
+      }
+      a:focus-visible {
+        outline: 2px solid var(--link);
+        outline-offset: 2px;
+      }
+      /* Inside the app: its own Back button and page gutter are already there. */
+      :root[data-embedded] .back {
+        display: none;
+      }
+      :root[data-embedded] main {
+        margin: 0;
+        padding: 0 0 24px;
+      }
+      :root[data-embedded] .draft {
+        margin-top: 0;
+      }
+      .site-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; margin: 0 0 20px; }
+      .site-nav a { text-decoration: none; font-weight: 600; }
+      .site-nav a[aria-current='page'] { color: var(--text); }
+      .site-nav .site-name { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; font-weight: 800; margin-right: auto; color: var(--text); }
+      .site-footer { margin: 28px 0 0; font-size: 14px; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav class="site-nav" aria-label="Layerprice">
+        <a href="index.html" class="site-name">Layerprice</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="imprint.html">Imprint</a>
+      </nav>
+      <p class="langs"><a href="#en">English</a> · <a href="#de">Deutsch</a></p>
+
+      <article id="en" lang="en">
+        <h1>Privacy policy</h1>
+        <p>Last updated: 18 December 2026</p>
+
+        <h2>Who is responsible</h2>
+        <p>
+          Zevren Studios, India. Email: test.support@example.com. Layerprice is made and offered by
+          one individual developer, not a company; “we” and “us” mean this developer. For India's
+          Digital Personal Data Protection Act, 2023 we are the data fiduciary; for the EU General
+          Data Protection Regulation (GDPR) we are the controller.
+        </p>
+
+        <h2>The short version</h2>
+        <p>
+          Layerprice has no account, no ads, no analytics and no tracking. Everything you type stays
+          on your device. Data leaves your phone only to check, buy or restore a plan, and then only
+          what the purchase needs. While no plans are on sale in the app, it sends nothing to us or
+          to RevenueCat.
+        </p>
+
+        <h2>What stays on your device</h2>
+        <p>
+          Printers, filaments, jobs, customers, extras, templates, batches and settings are stored
+          in the app's own storage on your device. We cannot see them. Customer names, email
+          addresses, phone numbers and postal addresses you type in, your business details and your
+          logo are stored only there. Deleting the app deletes it from the phone.
+        </p>
+        <p>
+          If Android backup is switched on for your Google account, Android can include this app's
+          data in that backup so it comes back on a new phone. Google stores it encrypted under your
+          account; we cannot see it. You can turn this off in your phone's backup settings.
+        </p>
+        <p>
+          A backup file, a PDF quote or a shared summary is created only when you ask for one, and
+          goes only where you send or save it.
+        </p>
+
+        <h2>Opening slicer files</h2>
+        <p>
+          When you import a slicer file, the app reads it on your device to take the weight and
+          time. The file is not uploaded or kept.
+        </p>
+
+        <h2>Plans: checking, buying and restoring</h2>
+        <p>
+          This part applies only while plans are on sale in the app. A version of the app that sells
+          no plans does not contact RevenueCat.
+        </p>
+        <p>
+          Plans (Maker and Studio) are bought through Google Play. Google processes the payment
+          under the Google Privacy Policy; we never receive your payment details.
+        </p>
+        <p>
+          To check which plan you have, the app uses RevenueCat (RevenueCat, Inc., USA). A
+          subscription can renew or end, so the app checks when it starts, and again when you open
+          the plans page, buy or restore. Each time it sends RevenueCat a random app user ID created
+          on your device, your Google Play purchase token and receipt, the app version, and basic
+          device data such as the device type, operating system version, country and language. Like
+          any internet service, RevenueCat also receives your IP address. RevenueCat does not get
+          your name, email address, advertising ID or anything you typed into the app.
+        </p>
+        <p>
+          We use this data to give you the plan you bought. Under the Indian Act this is a use of
+          data you provide for that purpose (section 7(a)); under the GDPR it is needed to perform
+          the purchase contract (Art. 6(1)(b)). RevenueCat also shows us the purchase history
+          recorded for each random app user ID (such as product, dates, estimated price and country)
+          and sales totals. We use this to answer purchase questions, to run the business and for
+          our accounts and taxes (GDPR Art. 6(1)(b), (f) and (c)). We do not use this data for
+          advertising or to build a profile of you.
+        </p>
+        <p>
+          RevenueCat processes the data on our behalf under its data processing agreement, on
+          servers in the USA (Amazon Web Services). For transfers from the EU, the UK and
+          Switzerland, that agreement includes the European Commission's Standard Contractual
+          Clauses (GDPR Art. 46(2)(c)). RevenueCat's privacy policy:
+          <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener"
+            >revenuecat.com/privacy</a
+          >.
+        </p>
+
+        <h2>Security</h2>
+        <p>
+          Everything you type stays in the app's private storage, which other apps cannot read. Data
+          sent to RevenueCat and Google Play travels encrypted (HTTPS/TLS), and RevenueCat stores it
+          encrypted. The app has no server of its own and no account, so there is no password and no
+          user database on a server of ours that could leak. Mail you send us, order records and
+          sales reports are kept where only we have access.
+        </p>
+
+        <h2>Feedback and questions</h2>
+        <p>
+          Settings → Support opens your own mail app with a draft that contains the app version, the
+          language and, in the app, the random purchase ID (the app user ID described above), so we
+          can find your purchase. Nothing is sent until you send the mail. If you write to us, we
+          receive your email address and what you write, and use them only to answer you (DPDP Act
+          section 7(a); GDPR Art. 6(1)(b) and (f)). We delete the conversation when it is settled,
+          unless the law requires us to keep it.
+        </p>
+        <h2>Permissions</h2>
+        <p>
+          The app asks only for internet access and network status (to check and buy plans), and,
+          while plans are on sale, for Google Play Billing (to buy them). It does not use your
+          location, contacts, camera, microphone or photos. Files are opened through Android's own
+          file picker, so the app sees only the file you choose.
+        </p>
+
+        <h2>Google Play</h2>
+        <p>
+          The app is installed through Google Play. Google processes data about downloads and your
+          device under its own privacy policy. In the Google Play Console we see summary statistics
+          (for example the number of installs and crashes) that do not identify you. For each
+          purchase, Google Play also gives us an order record: order number, product, price and
+          taxes, dates, refunds and where the buyer is (country, and in some cases state, postal
+          code or city). If you give us your Google account email, we can also look your order up by
+          it. We use order records to provide and refund purchases and for accounting and tax (GDPR
+          Art. 6(1)(b) and (c)).
+        </p>
+        <p>
+          The app can show Google Play's own review sheet and Google Play's in-app update. Both are
+          run by Google Play on your phone; the app is not told whether or how you rated it, and we
+          receive nothing from either.
+        </p>
+
+        <h2>How long data is kept</h2>
+        <p>
+          Data on your device stays until you delete it or the app. Purchase records at Google and
+          RevenueCat, and any sales reports we download from Google Play, are kept as long as they
+          are needed to prove your purchase and as tax and accounting law require. If you ask us to
+          delete your purchase record at RevenueCat, we delete it there; your plan then has to be
+          restored from Google Play the next time you open the app. Google keeps its own records of
+          your purchase under its privacy policy.
+        </p>
+
+        <h2>Your rights</h2>
+        <p>
+          You may ask for a summary of the personal data we process, and for it to be corrected,
+          completed or erased. Under the GDPR you may also ask for a copy of it or a limit on its
+          use, and object to its use. Write to the grievance officer named in the
+          <a href="imprint.html">imprint</a>; we acknowledge within 48 hours and answer within one
+          month. Under the Indian Act you may also nominate someone to use these rights for you.
+        </p>
+        <p>
+          If you are not satisfied, you may complain to the Data Protection Board of India, or, if
+          you live in the EU, to the data protection authority where you live. Apart from mail you
+          send us, the data about you that we can see is the order records from Google Play and the
+          purchase records at RevenueCat, so a request usually concerns those. To find yours, send
+          us the Google Play order number of your purchase (it starts with "GPA." and is in the
+          receipt email from Google Play), or write from Settings → Support, which adds the purchase
+          ID.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          The app is a business tool for people aged 13 and over. It is not aimed at children under
+          13.
+        </p>
+
+        <h2>Changes</h2>
+        <p>
+          If this policy changes, the new version is published here with a new date. Changes to what
+          data leaves your device are also named in the app's release notes.
+        </p>
+      </article>
+
+      <article id="de" lang="de">
+        <h1>Datenschutzerklärung</h1>
+        <p>Stand: 18. Dezember 2026</p>
+
+        <h2>Verantwortlich</h2>
+        <p>
+          Zevren Studios, Indien. E-Mail: test.support@example.com. Layerprice wird von einer
+          einzelnen Person entwickelt und angeboten, nicht von einem Unternehmen; „wir“ und „uns“
+          meint diese Person. Nach dem indischen Digital Personal Data Protection Act, 2023 sind wir
+          „Data Fiduciary“, nach der Datenschutz-Grundverordnung (DSGVO) Verantwortlicher.
+        </p>
+
+        <h2>Kurz gesagt</h2>
+        <p>
+          Layerprice hat kein Konto, keine Werbung, keine Analyse und kein Tracking. Alles, was du
+          eingibst, bleibt auf deinem Gerät. Daten verlassen dein Telefon nur, um einen Tarif zu
+          prüfen, zu kaufen oder wiederherzustellen, und dann nur, was der Kauf braucht. Solange in
+          der App keine Tarife angeboten werden, sendet sie nichts an uns oder an RevenueCat.
+        </p>
+
+        <h2>Was auf deinem Gerät bleibt</h2>
+        <p>
+          Drucker, Filamente, Aufträge, Kunden, Extras, Vorlagen, Sammelaufträge und Einstellungen
+          liegen im eigenen Speicher der App auf deinem Gerät. Wir sehen sie nicht. Namen,
+          E-Mail-Adressen, Telefonnummern und Anschriften von Kunden, die du eingibst, deine
+          Geschäftsangaben und dein Logo liegen nur dort. Wenn du die App löschst, ist alles vom
+          Telefon gelöscht.
+        </p>
+        <p>
+          Ist die Android-Sicherung für dein Google-Konto eingeschaltet, kann Android die Daten
+          dieser App in diese Sicherung aufnehmen, damit sie auf einem neuen Telefon zurückkommen.
+          Google speichert sie verschlüsselt unter deinem Konto; wir sehen sie nicht. Du kannst das
+          in den Sicherungseinstellungen deines Telefons ausschalten.
+        </p>
+        <p>
+          Eine Sicherungsdatei, ein PDF-Angebot oder eine geteilte Zusammenfassung entsteht nur,
+          wenn du sie anforderst, und geht nur dorthin, wohin du sie sendest oder speicherst.
+        </p>
+
+        <h2>Slicer-Dateien öffnen</h2>
+        <p>
+          Wenn du eine Slicer-Datei importierst, liest die App sie auf deinem Gerät, um Gewicht und
+          Zeit zu übernehmen. Die Datei wird weder hochgeladen noch aufbewahrt.
+        </p>
+
+        <h2>Tarife prüfen, kaufen und wiederherstellen</h2>
+        <p>
+          Dieser Teil gilt nur, solange in der App Tarife angeboten werden. Eine Version der App,
+          die keine Tarife verkauft, kontaktiert RevenueCat nicht.
+        </p>
+        <p>
+          Tarife (Maker und Studio) werden über Google Play gekauft. Google verarbeitet die Zahlung
+          nach der Google-Datenschutzerklärung; deine Zahlungsdaten erhalten wir nie.
+        </p>
+        <p>
+          Um zu prüfen, welchen Tarif du hast, nutzt die App RevenueCat (RevenueCat, Inc., USA). Ein
+          Abo kann sich verlängern oder enden, daher prüft die App beim Start und erneut, wenn du
+          die Tarifseite öffnest, kaufst oder wiederherstellst. Jedes Mal sendet die App an
+          RevenueCat eine zufällige, auf deinem Gerät erzeugte App-Nutzer-ID, dein
+          Google-Play-Kauftoken und den Beleg, die App-Version sowie einfache Gerätedaten wie
+          Gerätetyp, Betriebssystemversion, Land und Sprache. Wie jeder Internetdienst erhält
+          RevenueCat auch deine IP-Adresse. RevenueCat erhält weder deinen Namen noch deine
+          E-Mail-Adresse, deine Werbe-ID oder etwas, das du in die App eingibst.
+        </p>
+        <p>
+          Wir nutzen diese Daten, um dir den gekauften Tarif bereitzustellen. Nach dem indischen
+          Gesetz ist das eine Nutzung von Daten, die du für diesen Zweck angibst (Section 7(a));
+          nach der DSGVO ist sie zur Erfüllung des Kaufvertrags nötig (Art. 6 Abs. 1 lit. b).
+          RevenueCat zeigt uns außerdem die Kaufhistorie zu jeder zufälligen App-Nutzer-ID (etwa
+          Produkt, Daten, geschätzter Preis und Land) sowie Verkaufssummen. Wir nutzen das, um
+          Fragen zu Käufen zu beantworten, das Geschäft zu führen, und für Buchhaltung und Steuern
+          (Art. 6 Abs. 1 lit. b, f und c DSGVO). Wir nutzen diese Daten weder für Werbung noch für
+          ein Profil über dich.
+        </p>
+        <p>
+          RevenueCat verarbeitet die Daten in unserem Auftrag auf Grundlage seines
+          Auftragsverarbeitungsvertrags auf Servern in den USA (Amazon Web Services). Für
+          Übermittlungen aus der EU, dem Vereinigten Königreich und der Schweiz enthält dieser
+          Vertrag die Standardvertragsklauseln der Europäischen Kommission (Art. 46 Abs. 2 lit. c
+          DSGVO). Datenschutzerklärung von RevenueCat:
+          <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener"
+            >revenuecat.com/privacy</a
+          >.
+        </p>
+
+        <h2>Sicherheit</h2>
+        <p>
+          Alles, was du eingibst, liegt im privaten Speicher der App, den andere Apps nicht lesen
+          können. Daten an RevenueCat und Google Play werden verschlüsselt übertragen (HTTPS/TLS),
+          und RevenueCat speichert sie verschlüsselt. Die App hat keinen eigenen Server und kein
+          Konto; es gibt also kein Passwort und keine Nutzerdatenbank auf einem Server von uns, die
+          abhandenkommen könnte. E-Mails, die du uns schickst, Bestelldaten und Verkaufsberichte
+          liegen dort, wo nur wir Zugriff haben.
+        </p>
+
+        <h2>Feedback und Fragen</h2>
+        <p>
+          Einstellungen → Hilfe und Kontakt öffnet deine eigene Mail-App mit einem Entwurf, der
+          App-Version, Sprache und in der App die zufällige Kauf-ID (die oben beschriebene
+          App-Nutzer-ID) enthält, damit wir deinen Kauf finden. Gesendet wird erst, wenn du die Mail
+          abschickst. Schreibst du uns, erhalten wir deine E-Mail-Adresse und deine Nachricht und
+          nutzen sie nur, um dir zu antworten (DPDP Act Section 7(a); DSGVO Art. 6 Abs. 1 lit. b und
+          f). Wir löschen den Austausch, wenn er erledigt ist, sofern das Gesetz keine längere
+          Aufbewahrung verlangt.
+        </p>
+        <h2>Berechtigungen</h2>
+        <p>
+          Die App fragt nur nach Internetzugriff und Netzwerkstatus (um Tarife zu prüfen und zu
+          kaufen) und, solange Tarife angeboten werden, nach Google Play Billing (um sie zu kaufen).
+          Sie nutzt weder Standort noch Kontakte, Kamera, Mikrofon oder Fotos. Dateien werden über
+          Androids eigene Dateiauswahl geöffnet; die App sieht nur die Datei, die du auswählst.
+        </p>
+
+        <h2>Google Play</h2>
+        <p>
+          Die App wird über Google Play installiert. Google verarbeitet Daten zu Downloads und
+          deinem Gerät nach eigener Datenschutzerklärung. In der Google Play Console sehen wir
+          zusammengefasste Statistiken (etwa Zahl der Installationen und Abstürze), die dich nicht
+          erkennen lassen. Zu jedem Kauf stellt uns Google Play außerdem einen Bestelldatensatz
+          bereit: Bestellnummer, Produkt, Preis und Steuern, Daten, Erstattungen und den Ort der
+          kaufenden Person (Land, teils auch Bundesland, Postleitzahl oder Stadt). Nennst du uns die
+          E-Mail-Adresse deines Google-Kontos, können wir deine Bestellung auch darüber finden. Wir
+          nutzen Bestelldaten, um Käufe bereitzustellen und zu erstatten, und für Buchhaltung und
+          Steuern (Art. 6 Abs. 1 lit. b und c DSGVO).
+        </p>
+        <p>
+          Die App kann das Bewertungsfenster von Google Play und das In-App-Update von Google Play
+          zeigen. Beides läuft über Google Play auf deinem Handy; die App erfährt nicht, ob oder wie
+          du bewertet hast, und wir erhalten aus beidem nichts.
+        </p>
+
+        <h2>Speicherdauer</h2>
+        <p>
+          Daten auf deinem Gerät bleiben, bis du sie oder die App löschst. Kaufbelege bei Google und
+          RevenueCat sowie Verkaufsberichte, die wir aus Google Play herunterladen, werden so lange
+          aufbewahrt, wie sie zum Nachweis deines Kaufs nötig sind und Steuer- und Buchführungsrecht
+          es verlangen. Bittest du uns, deinen Kaufbeleg bei RevenueCat zu löschen, löschen wir ihn
+          dort; dein Tarif wird dann beim nächsten Öffnen der App aus Google Play wiederhergestellt.
+          Google bewahrt eigene Unterlagen zu deinem Kauf nach seiner Datenschutzerklärung auf.
+        </p>
+
+        <h2>Deine Rechte</h2>
+        <p>
+          Du kannst eine Übersicht der von uns verarbeiteten personenbezogenen Daten sowie deren
+          Berichtigung, Vervollständigung oder Löschung verlangen. Nach der DSGVO kannst du außerdem
+          eine Kopie oder eine Einschränkung der Verarbeitung verlangen und der Verarbeitung
+          widersprechen. Schreib an die im <a href="imprint.html">Impressum</a>
+          genannte Beschwerdestelle; wir bestätigen innerhalb von 48 Stunden und antworten innerhalb
+          eines Monats. Nach dem indischen Gesetz kannst du auch eine Person benennen, die diese
+          Rechte für dich ausübt.
+        </p>
+        <p>
+          Bist du nicht zufrieden, kannst du dich beim Data Protection Board of India beschweren
+          oder, wenn du in der EU lebst, bei der Datenschutzaufsichtsbehörde an deinem Wohnort.
+          Abgesehen von E-Mails, die du uns schickst, sind die Daten über dich, die wir sehen
+          können, die Bestelldaten aus Google Play und die Kaufbelege bei RevenueCat; eine Anfrage
+          betrifft daher meist diese. Damit wir deinen finden, schick uns die
+          Google-Play-Bestellnummer deines Kaufs (sie beginnt mit „GPA.“ und steht in der
+          Beleg-E-Mail von Google Play), oder schreib über Einstellungen → Hilfe und Kontakt, das
+          die Kauf-ID einfügt.
+        </p>
+
+        <h2>Kinder</h2>
+        <p>
+          Die App ist ein Werkzeug für die Arbeit für Menschen ab 13 Jahren. Sie richtet sich nicht
+          an Kinder unter 13.
+        </p>
+
+        <h2>Änderungen</h2>
+        <p>
+          Ändert sich diese Erklärung, steht die neue Fassung mit neuem Datum hier. Änderungen
+          daran, welche Daten dein Gerät verlassen, nennen wir auch in den Versionshinweisen der
+          App.
+        </p>
+      </article>
+      <p class="site-footer">Layerprice · <a href="mailto:test.support@example.com">test.support@example.com</a> · <a href="https://play.google.com/store/apps/details?id=com.zevren.layerprice">Google Play</a></p>
+    </main>
+  </body>
+</html>

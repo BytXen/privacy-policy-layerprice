@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Terms · Nutzungsbedingungen · Layerprice</title>
+    <style>
+      /* The app's colours, type and radius (src/css/tokens.css), so these pages look like it. */
+      @font-face {
+        font-family: 'Inter';
+        font-weight: 400 700;
+        font-display: swap;
+        src: url('inter-latin.woff2') format('woff2');
+      }
+      @font-face {
+        font-family: 'Plus Jakarta Sans';
+        font-weight: 600 800;
+        font-display: swap;
+        src: url('plus-jakarta-sans-latin.woff2') format('woff2');
+      }
+      :root,
+      :root[data-theme='light'] {
+        color-scheme: light;
+        --bg: #eef0f3;
+        --surface: #ffffff;
+        --text: #0e1116;
+        --muted: #5a6170;
+        --rule: #e2e5ea;
+        --link: #c2410c;
+        --draft-bg: #fffbeb;
+        --draft-ink: #92400e;
+        --draft-edge: #fde68a;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme='light']) {
+          color-scheme: dark;
+          --bg: #0b0d10;
+          --surface: #15181d;
+          --text: #eef0f3;
+          --muted: #9aa3af;
+          --rule: #22262d;
+          --link: #fb923c;
+          --draft-bg: #2a2213;
+          --draft-ink: #f6c87a;
+          --draft-edge: #5c4813;
+        }
+      }
+      :root[data-theme='dark'] {
+        color-scheme: dark;
+        --bg: #0b0d10;
+        --surface: #15181d;
+        --text: #eef0f3;
+        --muted: #9aa3af;
+        --rule: #22262d;
+        --link: #fb923c;
+        --draft-bg: #2a2213;
+        --draft-ink: #f6c87a;
+        --draft-edge: #5c4813;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          0.9375rem/1.6 'Inter',
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+        overflow-wrap: break-word;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 16px 16px 48px;
+      }
+      .back {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        color: var(--text);
+        font-size: 1rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .draft {
+        margin: 8px 0 16px;
+        padding: 12px 16px;
+        border: 1px solid var(--draft-edge);
+        border-radius: 14px;
+        background: var(--draft-bg);
+        color: var(--draft-ink);
+        font-size: 0.8125rem;
+        line-height: 1.5;
+      }
+      .langs {
+        display: flex;
+        gap: 8px;
+        margin: 0;
+        font-size: 0;
+      }
+      .langs a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        padding: 0 16px;
+        border-radius: 12px;
+        background: var(--surface);
+        color: var(--text);
+        font-size: 0.875rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      article {
+        margin-top: 16px;
+        padding: 20px;
+        border-radius: 20px;
+        background: var(--surface);
+        scroll-margin-top: 8px;
+      }
+      h1,
+      h2 {
+        font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+        line-height: 1.25;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 1.75rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        margin: 20px 0 8px;
+        padding-top: 20px;
+        border-top: 1px solid var(--rule);
+        font-size: 1.0625rem;
+        font-weight: 700;
+      }
+      p,
+      ul {
+        margin: 0 0 12px;
+        color: var(--muted);
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin: 0 0 8px;
+      }
+      article > :last-child {
+        margin-bottom: 0;
+      }
+      strong {
+        color: var(--text);
+      }
+      a {
+        color: var(--link);
+        overflow-wrap: anywhere;
+      }
+      a:focus-visible {
+        outline: 2px solid var(--link);
+        outline-offset: 2px;
+      }
+      /* Inside the app: its own Back button and page gutter are already there. */
+      :root[data-embedded] .back {
+        display: none;
+      }
+      :root[data-embedded] main {
+        margin: 0;
+        padding: 0 0 24px;
+      }
+      :root[data-embedded] .draft {
+        margin-top: 0;
+      }
+      .site-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; margin: 0 0 20px; }
+      .site-nav a { text-decoration: none; font-weight: 600; }
+      .site-nav a[aria-current='page'] { color: var(--text); }
+      .site-nav .site-name { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; font-weight: 800; margin-right: auto; color: var(--text); }
+      .site-footer { margin: 28px 0 0; font-size: 14px; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav class="site-nav" aria-label="Layerprice">
+        <a href="index.html" class="site-name">Layerprice</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html" aria-current="page">Terms</a>
+        <a href="imprint.html">Imprint</a>
+      </nav>
+      <p class="langs"><a href="#en">English</a> · <a href="#de">Deutsch</a></p>
+
+      <article id="en" lang="en">
+        <h1>Terms</h1>
+        <p>Last updated: 18 December 2026</p>
+
+        <h2>Who offers the app</h2>
+        <p>
+          Layerprice is offered by Zevren Studios, India (see the
+          <a href="imprint.html">imprint</a>). Email: test.support@example.com. Layerprice is made and
+          offered by one individual developer, not a company. In these terms, “we” and “us” mean
+          this developer.
+        </p>
+
+        <h2>What Layerprice does</h2>
+        <p>
+          Layerprice works out the cost of a 3D print and a suggested price from the numbers you
+          enter. The results are estimates. They are only as good as the weight, time, prices and
+          rates you type in. Check a price before you rely on it.
+        </p>
+
+        <h2>What it does not do</h2>
+        <p>
+          The app formats what you enter. It does not decide whether tax applies to you, which tax
+          rate is right, or what a quote must contain where you work. Check these with your tax
+          adviser or the relevant authority. A quote made with the app is your offer to your
+          customer, not ours.
+        </p>
+
+        <h2>Free use</h2>
+        <p>
+          The app is free to install and use. While plans are on sale, the free version includes a
+          limited number of slicer file imports, shown in the app; while no plans are on sale, every
+          feature the app shows is free.
+        </p>
+
+        <h2>Plans: Maker and Studio</h2>
+        <p>
+          Maker adds PDF quotes, unlimited slicer file imports and the option to remove the footer
+          line from shared summaries. Studio includes Maker and adds spool stock and selling-online
+          figures (marketplace fees, shipping, net profit and break-even price). Plans are sold
+          through Google Play, either as a subscription (monthly or yearly) or, for Maker, as a
+          one-time purchase. Google Play runs the checkout and takes the payment under the Google
+          Play Terms of Service. Depending on where you live, the seller of the plan is a Google
+          company or we ourselves, with Google Play processing the sale. These terms cover how you
+          use the app. The price is shown in Google Play before you buy. You can ask for a refund
+          through Google Play under its refund policy, or write to us. A plan belongs to your Google
+          account and can be restored on another device with the same account.
+        </p>
+        <p>
+          A subscription renews automatically at the end of each period until you cancel it in
+          Google Play (Subscriptions). Cancelling stops the next renewal; the plan stays active
+          until the paid period ends. A yearly plan may start with a free trial; unless you cancel
+          before the trial ends, it turns into the paid yearly plan. Moving from Maker to Studio
+          replaces the Maker subscription, and Google Play credits the time left. Switching between
+          monthly and yearly takes effect with the new price from your next billing date; moving
+          from Studio to Maker takes effect when the paid Studio period ends. Every change replaces
+          the old subscription, so only one plan bills, and Google Play shows the price and date
+          before you confirm. Prices of a subscription can change only with notice from Google Play,
+          which lets you cancel first.
+        </p>
+        <p>
+          Your saved data and backups are never locked behind a plan. If a plan ends for any reason,
+          everything you saved stays readable and exportable; only the paid features lock again.
+        </p>
+
+        <h2>Right of withdrawal in the EU</h2>
+        <p>
+          If you are a consumer in the EU, you normally have 14 days from the purchase to withdraw
+          from it without giving a reason. For digital purchases that start straight away, the law
+          lets this right end early, but only if you expressly agreed to the immediate start and
+          acknowledged that you lose the right; any such consent is asked for at the checkout.
+        </p>
+        <p>
+          To withdraw, send a clear statement within the 14 days: ask for a refund through Google
+          Play, or email us. Where a Google company is the seller, you can also send it to that
+          company as the Google Play Terms of Service describe. You may use this text: “I withdraw
+          from my purchase of the plan … , order number … , bought on … . Name, date.” If you
+          withdraw in time and the right has not ended, you get your money back within 14 days by
+          the same means of payment.
+        </p>
+        <p>
+          A free trial can be cancelled at any time before it ends at no cost. Google Play's own
+          refund options are not affected.
+        </p>
+
+        <h2>Updates and availability</h2>
+        <p>
+          We may update the app to fix errors, keep it working with new Android versions or add
+          features. We aim to keep the app available but cannot promise that it works without
+          interruption or on every device. When Google Play has a newer version, the app may ask you
+          to install it before you keep using it; data on your device stays.
+        </p>
+
+        <h2>Liability</h2>
+        <p>
+          As far as the law allows, we are not liable for indirect or consequential loss, such as
+          lost profit from a price you set with the app, and our total liability is limited to the
+          amount you paid for your plan in the last twelve months. Nothing in these terms limits
+          liability that cannot be limited by law, for example for intent, gross negligence or
+          injury to life, body or health, or your rights as a consumer.
+        </p>
+
+        <h2>Complaints</h2>
+        <p>
+          Write to the grievance officer named in the <a href="imprint.html">imprint</a>. We
+          acknowledge a complaint within 48 hours and aim to resolve it within one month.
+        </p>
+
+        <h2>Law and courts</h2>
+        <p>
+          The laws of India apply. The courts of India have jurisdiction. If you are a consumer, you
+          keep the protection of the mandatory consumer laws of the country where you live and may
+          also go to the courts or consumer bodies there.
+        </p>
+      </article>
+
+      <article id="de" lang="de">
+        <h1>Nutzungsbedingungen</h1>
+        <p>Stand: 18. Dezember 2026</p>
+
+        <h2>Anbieter</h2>
+        <p>
+          Layerprice wird angeboten von Zevren Studios, Indien (siehe
+          <a href="imprint.html">Impressum</a>). E-Mail: test.support@example.com. Layerprice wird
+          von einer einzelnen Person entwickelt und angeboten, nicht von einem Unternehmen. „Wir“
+          und „uns“ meint in diesen Bedingungen diese Person.
+        </p>
+
+        <h2>Was Layerprice tut</h2>
+        <p>
+          Layerprice berechnet aus deinen Angaben die Kosten eines 3D-Drucks und einen
+          Preisvorschlag. Die Ergebnisse sind Schätzungen. Sie sind nur so genau wie Gewicht, Zeit,
+          Preise und Sätze, die du eingibst. Prüfe einen Preis, bevor du dich darauf verlässt.
+        </p>
+
+        <h2>Was es nicht tut</h2>
+        <p>
+          Die App formatiert deine Angaben. Sie entscheidet nicht, ob für dich Steuer anfällt,
+          welcher Steuersatz richtig ist oder was ein Angebot bei dir enthalten muss. Kläre das mit
+          deiner Steuerberatung oder der zuständigen Stelle. Ein mit der App erstelltes Angebot ist
+          dein Angebot an deine Kundschaft, nicht unseres.
+        </p>
+
+        <h2>Kostenlose Nutzung</h2>
+        <p>
+          Die App ist kostenlos installierbar und nutzbar. Solange Tarife angeboten werden, enthält
+          die kostenlose Version eine begrenzte Zahl von Slicer-Importen, die in der App angezeigt
+          wird; solange keine Tarife angeboten werden, ist jede Funktion, die die App zeigt,
+          kostenlos.
+        </p>
+
+        <h2>Tarife: Maker und Studio</h2>
+        <p>
+          Maker bringt PDF-Angebote, unbegrenzte Slicer-Importe und die Möglichkeit, die Fußzeile in
+          geteilten Zusammenfassungen zu entfernen. Studio enthält Maker und bringt den
+          Spulenbestand und die Zahlen für den Online-Verkauf (Marktplatzgebühren, Versand,
+          Nettogewinn und Break-even-Preis). Die Tarife werden über Google Play verkauft, als Abo
+          (monatlich oder jährlich) oder, bei Maker, als einmaliger Kauf. Bestellung und Zahlung
+          laufen über Google Play nach den Google-Play-Nutzungsbedingungen. Je nach Wohnsitzland
+          verkauft den Tarif ein Google-Unternehmen oder wir selbst, wobei Google Play den Verkauf
+          abwickelt. Diese Bedingungen hier regeln die Nutzung der App. Der Preis wird vor dem Kauf
+          in Google Play angezeigt. Eine Erstattung kannst du über Google Play nach dessen
+          Erstattungsrichtlinien beantragen oder uns schreiben. Ein Tarif gehört zu deinem
+          Google-Konto und lässt sich mit demselben Konto auf einem anderen Gerät wiederherstellen.
+        </p>
+        <p>
+          Ein Abo verlängert sich am Ende jedes Zeitraums automatisch, bis du es in Google Play
+          (Abos) kündigst. Die Kündigung beendet die nächste Verlängerung; der Tarif bleibt bis zum
+          Ende des bezahlten Zeitraums aktiv. Ein Jahrestarif kann mit einem kostenlosen Test
+          beginnen; kündigst du nicht vor dessen Ende, geht er in den bezahlten Jahrestarif über.
+          Der Wechsel von Maker zu Studio ersetzt das Maker-Abo, und Google Play rechnet die
+          Restzeit an. Ein Wechsel zwischen monatlich und jährlich gilt mit dem neuen Preis ab dem
+          nächsten Abrechnungstag; der Wechsel von Studio zu Maker gilt, wenn der bezahlte
+          Studio-Zeitraum endet. Jeder Wechsel ersetzt das alte Abo, es wird also nur ein Tarif
+          berechnet, und Google Play zeigt Preis und Datum, bevor du bestätigst. Preise eines Abos
+          können sich nur mit Ankündigung durch Google Play ändern, das dir vorher die Kündigung
+          ermöglicht.
+        </p>
+        <p>
+          Deine gespeicherten Daten und Sicherungen sind nie hinter einem Tarif gesperrt. Endet ein
+          Tarif aus irgendeinem Grund, bleibt alles Gespeicherte lesbar und exportierbar; nur die
+          bezahlten Funktionen sind wieder gesperrt.
+        </p>
+
+        <h2>Widerrufsrecht in der EU</h2>
+        <p>
+          Als Verbraucherin oder Verbraucher in der EU kannst du einen Kauf in der Regel innerhalb
+          von 14 Tagen ab dem Kauf ohne Angabe von Gründen widerrufen. Bei digitalen Käufen, die
+          sofort beginnen, kann dieses Recht nach dem Gesetz vorzeitig erlöschen, aber nur, wenn du
+          dem sofortigen Beginn ausdrücklich zugestimmt und bestätigt hast, dass du das Recht damit
+          verlierst; eine solche Zustimmung wird beim Bestellen abgefragt.
+        </p>
+        <p>
+          Für den Widerruf genügt eine eindeutige Erklärung innerhalb der 14 Tage: Beantrage eine
+          Erstattung über Google Play oder schreib uns eine E-Mail. Verkauft ein Google-Unternehmen,
+          kannst du die Erklärung auch an dieses richten, wie es die Google-Play-Nutzungsbedingungen
+          beschreiben. Du kannst diesen Text verwenden: „Ich widerrufe meinen Kauf des Tarifs … ,
+          Bestellnummer … , gekauft am … . Name, Datum.“ Widerrufst du rechtzeitig und ist das Recht
+          nicht erloschen, erhältst du dein Geld innerhalb von 14 Tagen auf demselben Zahlungsweg
+          zurück.
+        </p>
+        <p>
+          Einen kostenlosen Test kannst du vor seinem Ende jederzeit kostenlos kündigen. Die eigenen
+          Erstattungsmöglichkeiten von Google Play bleiben unberührt.
+        </p>
+
+        <h2>Updates und Verfügbarkeit</h2>
+        <p>
+          Wir können die App aktualisieren, um Fehler zu beheben, sie mit neuen Android-Versionen
+          lauffähig zu halten oder Funktionen zu ergänzen. Wir bemühen uns, die App verfügbar zu
+          halten, können aber nicht zusagen, dass sie ohne Unterbrechung oder auf jedem Gerät läuft.
+          Hat Google Play eine neuere Version, kann die App verlangen, sie zu installieren, bevor du
+          sie weiter nutzt; die Daten auf deinem Gerät bleiben.
+        </p>
+
+        <h2>Haftung</h2>
+        <p>
+          Soweit gesetzlich zulässig, haften wir nicht für indirekte oder Folgeschäden, etwa
+          entgangenen Gewinn aus einem mit der App festgelegten Preis, und unsere Haftung ist
+          insgesamt auf den in den letzten zwölf Monaten für deinen Tarif gezahlten Betrag begrenzt.
+          Nichts in diesen Bedingungen beschränkt eine Haftung, die gesetzlich nicht beschränkt
+          werden kann, etwa bei Vorsatz, grober Fahrlässigkeit oder Verletzung von Leben, Körper
+          oder Gesundheit, oder deine Rechte als Verbraucherin oder Verbraucher.
+        </p>
+
+        <h2>Beschwerden</h2>
+        <p>
+          Schreib an die im <a href="imprint.html">Impressum</a> genannte Beschwerdestelle. Wir
+          bestätigen eine Beschwerde innerhalb von 48 Stunden und bemühen uns, sie innerhalb eines
+          Monats zu klären.
+        </p>
+
+        <h2>Anwendbares Recht und Gerichtsstand</h2>
+        <p>
+          Es gilt indisches Recht. Zuständig sind die Gerichte in Indien. Bist du Verbraucherin oder
+          Verbraucher, bleiben die zwingenden Verbraucherschutzvorschriften deines Wohnsitzlandes
+          anwendbar, und du kannst dich auch an die Gerichte oder Verbraucherstellen dort wenden.
+        </p>
+      </article>
+      <p class="site-footer">Layerprice · <a href="mailto:test.support@example.com">test.support@example.com</a> · <a href="https://play.google.com/store/apps/details?id=com.zevren.layerprice">Google Play</a></p>
+    </main>
+  </body>
+</html>
